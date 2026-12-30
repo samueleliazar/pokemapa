@@ -1,0 +1,41 @@
+[
+  {
+    "id": "tienda-1",
+    "nombre": "Ejemplo TCG Centro",
+    "comuna": "Concepción",
+    "direccion": "Barros Arana 650, Galería Caracol (Local de prueba)",
+    "coords": [-36.8266, -73.0497],
+    "ligaOficial": true,
+    "mesasJuego": true,
+    "servicios": ["Sellado", "Singles", "Accesorios"],
+    "diasTorneo": "Miércoles y Sábado",
+    "instagram": "https://instagram.com",
+    "googleMapsUrl": "https://maps.google.com/?q=-36.8266,-73.0497"
+  },
+  {
+    "id": "tienda-2",
+    "nombre": "Ejemplo Puerto Cartas",
+    "comuna": "Talcahuano",
+    "direccion": "Sector El Trébol (Dirección de prueba)",
+    "coords": [-36.7915, -73.0630],
+    "ligaOficial": false,
+    "mesasJuego": true,
+    "servicios": ["Sellado", "Accesorios"],
+    "diasTorneo": "Viernes",
+    "instagram": "https://instagram.com",
+    "googleMapsUrl": "https://maps.google.com/?q=-36.7915,-73.0630"
+  },
+  {
+    "id": "tienda-3",
+    "nombre": "Ejemplo Biobío Sur TCG",
+    "comuna": "Los Ángeles",
+    "direccion": "Colón 320 (Dirección de prueba)",
+    "coords": [-37.4697, -72.3537],
+    "ligaOficial": true,
+    "mesasJuego": true,
+    "servicios": ["Sellado", "Singles", "Intercambio"],
+    "diasTorneo": "Sábado",
+    "instagram": "https://instagram.com",
+    "googleMapsUrl": "https://maps.google.com/?q=-37.4697,-72.3537"
+  }
+]
