@@ -72,4 +72,3 @@ El proyecto utiliza dos tablas principales protegidas con RLS:
 
 ---
 
-Desarrollado como proyecto de portafolio. Los datos de tiendas, horarios y ligas pueden cambiar con el tiempo; se recomienda confirmar directamente con cada local.
